@@ -1,0 +1,2 @@
+Thu  9 Oct 19:10:03 BST 2025 	 2 awkoutputfile.txt
+Thu  9 Oct 19:10:03 BST 2025 	 21 myawkscript.awk
